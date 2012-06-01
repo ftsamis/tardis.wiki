@@ -1,6 +1,6 @@
 # Welcome to the tardis wiki!
 
-[State of the Code](wiki/stateofthecode)
+[Current Code State](wiki/Current-Code-State)
 
 ### Old
 Sample C Code: [here](wiki/sample-code)
