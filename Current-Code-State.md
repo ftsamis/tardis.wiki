@@ -29,3 +29,6 @@
 ## Current simulation runs:
 
 ### W7 model spectrum and input photon wavelength and output wavelength
+
+[TARDIS spectrum](https://www.dropbox.com/s/67zop70672exujq/tardis_without_input.pdf)
+[TARDIS input wavelength vs output wavelength](https://www.dropbox.com/s/0tib06ewhifqyyi/tardis_macro_mz_in_vs_out.pdf)
