@@ -26,3 +26,6 @@
   * Convergence achieved with different input parameters
   * inner boundary temperature adjusted to achieve given emitted luminosity
 
+## Current simulation runs:
+
+### W7 model spectrum and input photon wavelength and output wavelength
