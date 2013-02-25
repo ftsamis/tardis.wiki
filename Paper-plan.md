@@ -33,7 +33,7 @@ Section 5: results
   - 5.1 reference calculation
   - 5.2 treatment of non-resonance scattering - macro atom vs down brach vs pure scattering (mostly a duplication of the Lucy 99 discussion except we have the full macro atom to compare too)
 
-/Users/stuartsim/figure_interactiontype_lucy99_250213.png
+
 
   - 5.3 full NLTE for Si, Ca, S? [combinations thereof?] versus, LTE excitation and versus NLTE with Jblues from rad. field model.
 [the above is giving us for 1 model, with 1 set of atomic data: a grid of 3 x 3 sets of assumptions: [macro atom, down branch, pure scattering] x [full NLTE, NLTE+from rad. field model, LTE] ]
