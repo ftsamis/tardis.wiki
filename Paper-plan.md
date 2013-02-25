@@ -25,6 +25,8 @@ Section 4:
   - pure Fe?
   - other tests - parameters similar to one of the abundance tomography cases?
   - Lucy 99 parameters?
+     - Luminosity density is wrong
+     - iteration happens with scattering rather than with downbranch or macroatom.
   - convergence test, iteration information, level population results blah blah
 
 Section 5: results
