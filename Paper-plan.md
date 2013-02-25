@@ -17,6 +17,7 @@ Section 3
   - atomic input
   - source of atomic data (how it's arranged/stored?)
   - processes treated
+  - treatment of ionization: LTE, nebular ionization (detailed to follow): this paper is about excitation
 
 Section 4:
   - simple code tests
@@ -24,6 +25,7 @@ Section 4:
   - pure Fe?
   - other tests - parameters similar to one of the abundance tomography cases?
   - Lucy 99 parameters?
+  - convergence test, iteration information, level population results blah blah
 
 Section 5: results
   - 5.1 reference calculation
