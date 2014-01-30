@@ -1,4 +1,4 @@
-**A bit of background information**
+## A bit of background information
 
 A [supernova](http://en.wikipedia.org/wiki/Supernova) marks the brilliant death throes of a star, during which it outshines its entire galaxy. It not only marks death, though: supernova ejecta change the evolution of the universe and enable the formation of planets and life as we know it. From the iron in your blood to the gold in your jewellery, supernovae return heavy elements assembled from the primordial hydrogen and helium left after the big bang.
 
@@ -6,12 +6,13 @@ There are still many mysteries surrounding supernovae (e.g. their precise origin
 
 A major part of the analysis is to compare with computer simulations of how we think these objects work. TARDIS is a code that can simulate spectra from inputs like supernova brightness, amount of Oxygen, amount of Silicon, etc. The idea is that if we put in the parameters that actually describe the supernovae the generated spectrum will closely match the observed spectrum.
 
-**The TARDIS project**
+## The TARDIS project
 
 TARDIS aims to be an easy to use piece of software for research and training purposes. Unlike many other scientific codes, we have purposefully made it open-source. This enables scientists to review the work (potentially helping to fix errors) and to use the code to analyze their observations. 
 
 TARDIS is also built in a modular fashion to enable other researchers
 
+## TARDIS participating in GSoC
  
 TARDIS is participating in the Google Summer of Code 2014 under the [Python organization](http://wiki.python.org/moin/SummerOfCode/2014). See [here](http://wiki.python.org/moin/SummerOfCode/2014) for information about participating as part of the Python organization, in particular the guidelines for prospective students. In particular, please note the following requirements:
 
