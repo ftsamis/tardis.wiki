@@ -8,9 +8,9 @@ A major part of the analysis is to compare with computer simulations of how we t
 
 ### The TARDIS project
 
-TARDIS aims to be an easy to use piece of software for research and training purposes. Unlike many other scientific codes, we have purposefully made it open-source. This enables scientists to review the work (potentially helping to fix errors) and to use the code to analyze their observations. 
+TARDIS aims to be an easy to use piece of software for research and training purposes. Unlike many other scientific codes, we have purposefully made it open-source. This enables scientists to use the code to analyze their observations, but also review the code and potentially fix errors.
 
-TARDIS is also built in a modular fashion to enable other researchers
+
 
 ### TARDIS participating in GSoC
  
@@ -27,4 +27,8 @@ Students are expected to work (remotely) on the project full time this summer, a
 If you are interested in participating, please join our mailing list, [tardis-sn-user](http://groups.google.com/group/tardis-sn-user), and let us know of your interest, so that we can pair you up with a prospective mentor to help you prepare your application.
 
 Below are ideas of projects for students. For any questions about the projects, please ask on our mailing list. If you have ideas of other projects, please also feel free to suggest these (but well in advance, so we have time to discuss possible plans)!
+
+ * TARDIS is split into two main parts. The main simulation part - for reasons of computational expedience in two parts - is written in cython. Cython (http://cython.org/) is a dialect of python that can be converted into compiled into fast C-code. Currently, the code works and is reasonably fast, but there are several ways to optimize it. This project would ask you to find a way to make the code faster. Python knowledge is essential, Cython knowledge is an advantage. 
+
+* One of the goals of TARDIS is to make it easy to use. The second project involves designing a web interface that let's users setup the input for TARDIS and subsequently send of the simulation to a cluster.
 
