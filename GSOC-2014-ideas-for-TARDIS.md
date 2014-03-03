@@ -28,7 +28,28 @@ If you are interested in participating, please join our mailing list, [tardis-sn
 
 Below are ideas of projects for students. For any questions about the projects, please ask on our mailing list. If you have ideas of other projects, please also feel free to suggest these (but well in advance, so we have time to discuss possible plans)!
 
- * TARDIS is split into two main parts. The main simulation part - for reasons of computational expedience in two parts - is written in cython. Cython (http://cython.org/) is a dialect of python that can be converted into compiled into fast C-code. Currently, the code works and is reasonably fast, but there are several ways to optimize it. This project would ask you to find a way to make the code faster. Python knowledge is essential, Cython knowledge is an advantage. 
 
-* One of the goals of TARDIS is to make it easy to use. The second project involves designing a web interface that let's users setup the input for TARDIS and subsequently send of the simulation to a cluster.
+### Speeding up TARDIS
+
+
+**Difficulty:** Advanced
+
+**Astronomy knowledge needed:** None/Low
+
+**Programming skills**: Python Cython
+
+**Description:** TARDIS is split into two main parts. The main simulation part - for reasons of computational expedience in two parts - is written in cython. Cython (http://cython.org/) is a dialect of python that can be converted into compiled into fast C-code. Currently, the code works and is reasonably fast, but there are several ways to optimize it. This project would ask you to find a way to make the code faster. Python knowledge is essential, Cython knowledge is an advantage. 
+
+
+### Webinterface for TARDIS
+
+
+**Difficulty:** Moderate - Advanced
+
+**Astronomy knowledge needed:** None/Low
+
+**Programming skills**: Python Cython Web
+
+
+* One of the goals of TARDIS is to make it easy to use. The second project involves designing a web interface that let's users setup the input for TARDIS and subsequently send of the simulation to a cluster. This way users do not have to install the software and can still use it to compare their data or teach with this tool.
 
