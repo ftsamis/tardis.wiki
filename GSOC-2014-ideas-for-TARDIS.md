@@ -28,6 +28,7 @@ If you are interested in participating, please join our mailing list, [tardis-sn
 
 Below are ideas of projects for students. For any questions about the projects, please ask on our mailing list. If you have ideas of other projects, please also feel free to suggest these (but well in advance, so we have time to discuss possible plans)!
 
+--------------
 
 ### Speeding up TARDIS
 
