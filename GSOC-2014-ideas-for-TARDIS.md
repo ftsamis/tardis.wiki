@@ -52,5 +52,5 @@ Below are ideas of projects for students. For any questions about the projects, 
 **Programming skills**: Python Cython Web
 
 
-* One of the goals of TARDIS is to make it easy to use. The second project involves designing a web interface that let's users setup the input for TARDIS and subsequently send of the simulation to a cluster. This way users do not have to install the software and can still use it to compare their data or teach with this tool.
+**Description** One of the goals of TARDIS is to make it easy to use. The second project involves designing a web interface that let's users setup the input for TARDIS and subsequently send of the simulation to a cluster. This way users do not have to install the software and can still use it to compare their data or teach with this tool.
 
