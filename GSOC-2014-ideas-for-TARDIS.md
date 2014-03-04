@@ -1,3 +1,8 @@
+### Applying to GSoC through TARDIS
+
+If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](http://docs.google.com/forms/d/1B9ej8FhYwH-wnS9uP8SQGz9HGpEJDH4oWDChxQp9XYo/viewform).
+More detailed information below.
+
 ### A bit of background information
 
 A [supernova](http://en.wikipedia.org/wiki/Supernova) marks the brilliant death throes of a star, during which it outshines its entire galaxy. It not only marks death, though: supernova ejecta change the evolution of the universe and enable the formation of planets and life as we know it. From the iron in your blood to the gold in your jewellery, supernovae return heavy elements assembled from the primordial hydrogen and helium left after the big bang.
@@ -24,7 +29,7 @@ TARDIS is participating in the Google Summer of Code 2014 under the [Python orga
 
 Students are expected to work (remotely) on the project full time this summer, and receive a $5,500 stipend! More information is available via the Python organization page on [expectations](http://wiki.python.org/moin/SummerOfCode/Expectations) from students, as well as the [application process](http://wiki.python.org/moin/SummerOfCode/Application). 
 
-If you are interested in participating, please join our mailing list, [tardis-sn-user](http://groups.google.com/group/tardis-sn-user), and let us know of your interest, so that we can pair you up with a prospective mentor to help you prepare your application.
+If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](http://docs.google.com/forms/d/1B9ej8FhYwH-wnS9uP8SQGz9HGpEJDH4oWDChxQp9XYo/viewform). You are more than welcome to introduce yourself on the list and discuss the planned contribution. We can then pair you up with a prospective mentor to help you prepare your application. 
 
 Below are ideas of projects for students. For any questions about the projects, please ask on our mailing list. If you have ideas of other projects, please also feel free to suggest these (but well in advance, so we have time to discuss possible plans)!
 
