@@ -39,26 +39,50 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 --------------
 
-### Speeding up TARDIS
+### Atomic Datasets
 
 
-**Difficulty:** Advanced
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None/Low - could be helpful
+
+**Programming skills**: Python, Parsing, Databases (SQLAlchemy experience would be great)
+
+**Description:** For TARDIS we need Atomic data XXXXXX
+
+
+
+### Visualization / GUI
+
+**Difficulty:** Moderate
 
 **Astronomy knowledge needed:** None/Low
 
-**Programming skills**: Python Cython
+**Description:** We need a GUI....
 
-**Description:** TARDIS is split into two main parts. The main simulation part - for reasons of computational expedience in two parts - is written in cython. Cython (http://cython.org/) is a dialect of python that can be converted into compiled into fast C-code. Currently, the code works and is reasonably fast, but there are several ways to optimize it. This project would ask you to find a way to make the code faster. Python knowledge is essential, Cython knowledge is an advantage. 
+### Parameter Fitting Search Algorithm
 
-
-### Webinterface for TARDIS
-
-
-**Difficulty:** Moderate - Advanced
+**Difficulty:** High
 
 **Astronomy knowledge needed:** None/Low
 
-**Programming skills**: Python Cython Web
+**Description:** XXXXX VYTAUTAS add things here XXXXX
 
 
-**Description** One of the goals of TARDIS is to make it easy to use. The second project involves designing a web interface that lets users setup the input for TARDIS and subsequently send of the simulation to a cluster. This way users do not have to install the software and can still use it to compare their data or teach with this tool.
+### Testing
+**Difficulty:** Low
+
+**Astronomy knowledge needed:** None/Low
+
+**Description:** Write tests
+
+
+### Documentation
+
+**Difficulty:** Low
+
+**Astronomy knowledge needed:** High (a physicist would also work)
+
+**Description:** Write documentation, explaining the physics. 
+
+
