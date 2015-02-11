@@ -1,2 +1,2 @@
-# Welcome to the TARDIS-SN wiki!
+# Welcome to the TARDIS-SN
 
