@@ -1,6 +1,6 @@
 ### Applying to GSoC through TARDIS
 
-If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](http://docs.google.com/forms/d/1B9ej8FhYwH-wnS9uP8SQGz9HGpEJDH4oWDChxQp9XYo/viewform).
+If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform).
 More detailed information below.
 
 ### A bit of background information
@@ -8,6 +8,9 @@ More detailed information below.
 A [supernova](http://en.wikipedia.org/wiki/Supernova) marks the brilliant death throes of a star, during which it outshines its entire galaxy. It not only marks death, though: supernova ejecta change the evolution of the universe and enable the formation of planets and life as we know it. From the iron in your blood to the gold in your jewellery, supernovae return heavy elements assembled from the primordial hydrogen and helium left after the big bang.
 
 There are still many mysteries surrounding supernovae (e.g. their precise origins, inner workings, ...). One way to study these objects in more detail is to split the light coming from these objects into its components (like using a prism) and analysing the resulting data (which is called a spectrum). 
+
+![Spectrum explanation from LBL](http://supernova.lbl.gov/~dnkasen/tutorial/graphics/sn_types.jpg)
+
 
 A major part of the analysis is to compare with computer simulations of how we think these objects work. TARDIS is a code that can simulate spectra from inputs like supernova brightness, amount of Oxygen, amount of Silicon, etc. The idea is that if we put in the parameters that actually describe the supernovae the generated spectrum will closely match the observed spectrum.
 
@@ -58,4 +61,3 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 
 **Description** One of the goals of TARDIS is to make it easy to use. The second project involves designing a web interface that lets users setup the input for TARDIS and subsequently send of the simulation to a cluster. This way users do not have to install the software and can still use it to compare their data or teach with this tool.
-
