@@ -48,7 +48,13 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 **Programming skills**: Python, Parsing, Databases (SQLAlchemy experience would be great)
 
-**Description:** In addition to the input parameters (brightness of the supernova, ejected mass of the different chemical elements, etc.) TARDIS requires data for describing the structure of atoms from different elements (e.g. a sodium atom is differently structured than an iron atom) !()[http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/imgqua/sodlev.gif]. 
+**Description:** In addition to the input parameters (brightness of the supernova, ejected mass of the different chemical elements, etc.) TARDIS requires data for describing the structure of atoms from different elements (e.g. a sodium atom is differently structured than an iron atom; see the Figure for the energy levels in Sodium).
+
+!()[http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/imgqua/sodlev.gif]. 
+
+This data is not measured by astronomers, but most often gathered in a lab by atomic physicists. As measurement equipment gets more and more precise, so do the measured structures of different elements. 
+
+Most of the time these data are available in simple ASCII files ((Silicon file)[http://kurucz.harvard.edu/atoms/1401/gf1401.gam]). Currently, in TARDIS we have parsed a set o
 
 
 
