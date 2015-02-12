@@ -66,6 +66,8 @@ For this project you would help us make parsers for a variety of formats from a 
 
 **Description:** We need a GUI....
 
+![](https://www.dropbox.com/s/jxzosmqkqk6b79d/Screenshot%202015-02-12%2022.35.36.png?dl=0)
+
 ### Parameter Fitting Search Algorithm
 
 **Difficulty:** High
