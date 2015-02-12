@@ -52,9 +52,9 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 ![](http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/imgqua/sodlev.gif)
 
-This data is not measured by astronomers, but most often gathered in a lab by atomic physicists. As measurement equipment gets more and more precise, so do the measured structures of different elements. 
+This data is not measured by astronomers, but most often gathered in a lab by atomic physicists. As measurement equipment gets more and more precise, so do the measured structures of different elements. Thus these values update from time to time and are often available in simple ASCII files (http://kurucz.harvard.edu/atoms/1401/gf1401.gam). While we have compiled a small atom data set from some specific sources for our initial work, we would like to get a collection of parsers that can read the different ASCII formats of the group and put this information in a uniform database. 
 
-Most of the time these data are available in simple ASCII files (http://kurucz.harvard.edu/atoms/1401/gf1401.gam). Currently, in TARDIS we have parsed a set o
+For this project you would help us make parsers for a variety of formats from a collection of atomic data sources (e.g. http://cdsweb.u-strasbg.fr/topbase/home.html, http://www.nist.gov/pml/data/asd.cfm, etc.) and in the second part put this into a database. The assembled database will not only be very interesting for us, but also for many other fields of astronomy that do rely on atomic data. 
 
 
 
@@ -90,4 +90,3 @@ Most of the time these data are available in simple ASCII files (http://kurucz.h
 **Astronomy knowledge needed:** High (a physicist would also work)
 
 **Description:** Write documentation, explaining the physics. 
-
