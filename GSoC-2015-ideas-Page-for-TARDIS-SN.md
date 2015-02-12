@@ -1,7 +1,7 @@
 ### Applying to GSoC through TARDIS
 
 If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform).
-For more information you can also go to the manual at [](https://tardis.readthedocs.org)
+For more information you can also go to the [Manual](https://tardis.readthedocs.org)
 
 ### A bit of background information
 
