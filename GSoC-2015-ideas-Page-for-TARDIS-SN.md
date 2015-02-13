@@ -74,7 +74,7 @@ For this project you would help us make parsers for a variety of formats from a 
 
 **Astronomy knowledge needed:** None/Low
 
-**Description:** XXXXX VYTAUTAS add things here XXXXX
+**Description:** In order to use TARDIS to estimate parameters of real supernovae we need to select TARDIS simulation parameters in such a way so as to produce spectra resembling those of real supernovae. When having a real spectrum, however, we don't know what those simulation parameters may be. The goal of this project would be to develop algorithms that when given a spectrum of a real supernova would produce a set of TARDIS simulation parameters (elemental abundances, etc.) that would produce a similar synthetic spectrum. This lets us estimate supernova parameters given it's spectrum. The problem here is that of optimization - we compare the two spectra (real and synthetic), estimate the difference between them numerically and try to find parameters that lower that number.
 
 
 ### Testing
