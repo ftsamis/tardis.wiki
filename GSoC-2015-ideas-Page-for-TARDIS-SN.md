@@ -76,14 +76,15 @@ For this project you would help us make parsers for a variety of formats from a 
 
 **Description:** In order to use TARDIS to estimate parameters of real supernovae we need to select TARDIS simulation parameters in such a way so as to produce spectra resembling those of real supernovae. When having a real spectrum, however, we don't know what those simulation parameters may be. The goal of this project would be to develop algorithms that when given a spectrum of a real supernova would produce a set of TARDIS simulation parameters (elemental abundances, etc.) that would produce a similar synthetic spectrum. This lets us estimate supernova parameters given it's spectrum. The problem here is that of optimization - we compare the two spectra (real and synthetic), estimate the difference between them numerically (as a single real number that is smaller when the spectra are more similar) and try to find parameters that lower that number. Estimating the difference between spectra is relatively straight forward. One way of doing it is to make the two spectra have the same number of points via interpolation and then use RMS error for each corresponding pair of points. Doing the actual optimization is harder and is subject to various practical and theoretical constraints. There exist already a lot of algorithms and methods for doing such optimization. These include but are not limited to:
 
-+ Various gradient descent methods or methods approximating them
-+ Evolutionary algorithms
-+ Differential evolution
-+ Simulated annealing
-+ Particle swarm optimization
++ various gradient descent methods or methods approximating them,
++ evolutionary algorithms,
++ differential evolution,
++ simulated annealing,
++ particle swarm optimization
 
 and many others.
 
+For this project the student would have to implement several optimization algorithms. One of the complications is that these algorithms require multiple runs of the TARDIS simulation which means they will have to run on supercomputer clusters. The algorithms then will have to be run several times with different real supernova spectra as inputs and the results of those algorithms (final error estimate and convergence speed) evaluated in order to determine which approaches are the most promising for this problem.
 
 ### Testing
 **Difficulty:** Low
