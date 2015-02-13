@@ -79,10 +79,4 @@ For this project the student would have to implement several optimization algori
 
 **Preliminaries:** Before the beginning of the program the student should choose a couple of untested bits of code, write tests for them and make a pull request.
 
-### Documentation
 
-**Difficulty:** Low
-
-**Astronomy knowledge needed:** High (a physicist would also work)
-
-**Description:** Write documentation, explaining the physics. 
