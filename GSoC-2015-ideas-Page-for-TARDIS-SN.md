@@ -34,7 +34,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 **Description:** In addition to the input parameters (brightness of the supernova, ejected mass of the different chemical elements, etc.) TARDIS requires data for describing the structure of atoms from different elements (e.g. a sodium atom is differently structured than an iron atom; see the Figure for the energy levels in Sodium).
 
-![](http://hyperphysics.phy-astr.gsu.edu/hbase/quantum/imgqua/sodlev.gif)
+![](https://d2gne97vdumgn3.cloudfront.net/api/file/YOEMzHHWS12xfK67BI3u)
 
 This data is not measured by astronomers, but most often gathered in a lab by atomic physicists. As measurement equipment gets more and more precise, so do the measured structures of different elements. Thus these values update from time to time and are often available in simple ASCII files (http://kurucz.harvard.edu/atoms/1401/gf1401.gam). While we have compiled a small atom data set from some specific sources for our initial work, we would like to get a collection of parsers that can read the different ASCII formats of the group and put this information in a uniform database. 
 
@@ -78,5 +78,4 @@ For this project the student would have to implement several optimization algori
 **Description:** The test coverage of TARDIS is currently somewhat spurious. This project would involve making sure that all aspects of TARDIS are covered by unit tests. This includes the core simulation routines that are written in C and all the Python code. The prospective student would have to come up with ways of testing C code (most likely via Cython wrappers) and write the tests within py.test framework which is what we use. For simulation code the student would have to capture typical output for various functions involved in physical simulations and build tests on top of that. This is needed for regression testing whenever any refactoring or changes happen in the simulation code.
 
 **Preliminaries:** Before the beginning of the program the student should choose a couple of untested bits of code, write tests for them and make a pull request.
-
 
