@@ -43,6 +43,7 @@ This data is not measured by astronomers, but most often gathered in a lab by at
 
 For this project you would help us make parsers for a variety of formats from a collection of atomic data sources (e.g. http://cdsweb.u-strasbg.fr/topbase/home.html, http://www.nist.gov/pml/data/asd.cfm, etc.) and in the second part put this into a database. The assembled database will not only be very interesting for us, but also for many other fields of astronomy that do rely on atomic data. 
 
+**Preliminaries**: The student should could write a small parser for some of the data tables that are publicly accessible (maybe using pyparsing). 
 
 
 ### Visualization
