@@ -26,25 +26,14 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 --------------
 
-### Atomic Datasets
+### Testing
+**Difficulty:** Easy
 
+**Astronomy knowledge needed:** Low
 
-**Difficulty:** Moderate
+**Description:** The test coverage of TARDIS is currently somewhat spurious. This project would involve making sure that all aspects of TARDIS are covered by unit tests. This includes the core simulation routines that are written in C and all the Python code. The prospective student would have to come up with ways of testing C code (most likely via Cython wrappers) and write the tests within py.test framework which is what we use. For simulation code the student would have to capture typical output for various functions involved in physical simulations and build tests on top of that. This is needed for regression testing whenever any refactoring or changes happen in the simulation code.
 
-**Astronomy knowledge needed:** None/Low - could be helpful
-
-**Programming skills**: Python, Parsing, Databases (SQLAlchemy experience would be great)
-
-**Description:** In addition to the input parameters (brightness of the supernova, ejected mass of the different chemical elements, etc.) TARDIS requires data for describing the structure of atoms from different elements (e.g. a sodium atom is differently structured than an iron atom; see the figure for a quick overview for carbon).
-
-![](https://d2gne97vdumgn3.cloudfront.net/api/file/YOEMzHHWS12xfK67BI3u)
-
-This data is not measured by astronomers, but most often gathered in a lab by atomic physicists. As measurement equipment gets more and more precise, so do the measured structures of different elements. Thus these values update from time to time and are often available in simple ASCII files (http://kurucz.harvard.edu/atoms/1401/gf1401.gam). While we have compiled a small atom data set from some specific sources for our initial work, we would like to get a collection of parsers that can read the different ASCII formats of the group and put this information in a uniform database. 
-
-For this project you would help us make parsers for a variety of formats from a collection of atomic data sources (e.g. http://cdsweb.u-strasbg.fr/topbase/home.html, http://www.nist.gov/pml/data/asd.cfm, etc.) and in the second part put this into a database. The assembled database will not only be very interesting for us, but also for many other fields of astronomy that do rely on atomic data. 
-
-**Preliminaries**: The student might write a small parser for some of the data tables that are publicly accessible (maybe using pyparsing). 
-
+**Preliminaries:** Before the beginning of the program the student should choose a couple of untested bits of code, write tests for them and make a pull request.
 
 ### Visualization
 
@@ -68,9 +57,28 @@ For this project you would help us make parsers for a variety of formats from a 
 
 **Preliminaries:** Before the beginning of the program the student should create a simple web interface for creating TARDIS YAML files.
 
+### Atomic Datasets
+
+
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None/Low - could be helpful
+
+**Programming skills**: Python, Parsing, Databases (SQLAlchemy experience would be great)
+
+**Description:** In addition to the input parameters (brightness of the supernova, ejected mass of the different chemical elements, etc.) TARDIS requires data for describing the structure of atoms from different elements (e.g. a sodium atom is differently structured than an iron atom; see the figure for a quick overview for carbon).
+
+![](https://d2gne97vdumgn3.cloudfront.net/api/file/YOEMzHHWS12xfK67BI3u)
+
+This data is not measured by astronomers, but most often gathered in a lab by atomic physicists. As measurement equipment gets more and more precise, so do the measured structures of different elements. Thus these values update from time to time and are often available in simple ASCII files (http://kurucz.harvard.edu/atoms/1401/gf1401.gam). While we have compiled a small atom data set from some specific sources for our initial work, we would like to get a collection of parsers that can read the different ASCII formats of the group and put this information in a uniform database. 
+
+For this project you would help us make parsers for a variety of formats from a collection of atomic data sources (e.g. http://cdsweb.u-strasbg.fr/topbase/home.html, http://www.nist.gov/pml/data/asd.cfm, etc.) and in the second part put this into a database. The assembled database will not only be very interesting for us, but also for many other fields of astronomy that do rely on atomic data. 
+
+**Preliminaries**: The student might write a small parser for some of the data tables that are publicly accessible (maybe using pyparsing). 
+
 ### Parameter Fitting Search Algorithm
 
-**Difficulty:** High
+**Difficulty:** Hard
 
 **Astronomy knowledge needed:** None/Low
 
@@ -84,12 +92,3 @@ For this project you would help us make parsers for a variety of formats from a 
 
 
 For this project the student would have to implement several optimization algorithms. One of the complications is that these algorithms require multiple runs of the TARDIS simulation which means they will have to run on supercomputer clusters. We will provide the prospective student access to compute clusters to allow to implement and test the methods. The algorithms then will have to be run several times with different real supernova spectra as inputs and the results of those algorithms (final error estimate and convergence speed) evaluated in order to determine which approaches are the most promising for this problem.
-
-### Testing
-**Difficulty:** Low
-
-**Astronomy knowledge needed:** Low
-
-**Description:** The test coverage of TARDIS is currently somewhat spurious. This project would involve making sure that all aspects of TARDIS are covered by unit tests. This includes the core simulation routines that are written in C and all the Python code. The prospective student would have to come up with ways of testing C code (most likely via Cython wrappers) and write the tests within py.test framework which is what we use. For simulation code the student would have to capture typical output for various functions involved in physical simulations and build tests on top of that. This is needed for regression testing whenever any refactoring or changes happen in the simulation code.
-
-**Preliminaries:** Before the beginning of the program the student should choose a couple of untested bits of code, write tests for them and make a pull request.
