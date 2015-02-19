@@ -15,7 +15,7 @@ A good first step is probably to start installing the software (http://tardis.re
 
 
 
-# A bit of background information
+## A bit of background information
 
 ![Supernova SN1994D; courtesy of Wikipedia](http://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/SN1994D.jpg/480px-SN1994D.jpg)
 
@@ -28,13 +28,14 @@ There are still many mysteries surrounding supernovae (e.g. their precise origin
 With sophisticated computer simulations astronomers try to reproduce their observed spectra to draw conclusion on the properties of the supernova ejecta and ultimately the explosion mechanism and progenitor stars. TARDIS is a code that can simulate spectra from inputs like supernova brightness, amount of Oxygen, amount of Silicon, etc. The idea is that if we put in the parameters that actually describe the supernovae the generated spectrum will closely match the observed spectrum.
 
 
-# The TARDIS project
+## The TARDIS project
 
 TARDIS aims to be an easy to use piece of software for research and training purposes. Unlike many other scientific codes, we have purposefully made it open-source. This enables scientists to use the code to analyze their observations, but also review the code and potentially fix errors.
 
 Below are ideas of projects for students. For any questions about the projects, please ask on our mailing list. If you have ideas of other projects, please also feel free to suggest these (but well in advance, so we have time to discuss possible plans)!
 
 --------------
+# List of project ideas
 
 ## Testing
 **Difficulty:** Easy
