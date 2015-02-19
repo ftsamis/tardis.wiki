@@ -45,7 +45,7 @@ For this project you would help us make parsers for a variety of formats from a 
 
 
 
-### Visualization / GUI
+### Visualization
 
 **Difficulty:** Easy
 
