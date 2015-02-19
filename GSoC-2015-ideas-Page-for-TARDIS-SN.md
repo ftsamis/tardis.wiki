@@ -80,7 +80,6 @@ For this project you would help us make parsers for a variety of formats from a 
 + simulated annealing,
 + particle swarm optimization
 
-and many others.
 
 For this project the student would have to implement several optimization algorithms. One of the complications is that these algorithms require multiple runs of the TARDIS simulation which means they will have to run on supercomputer clusters. We will provide the prospective student access to compute clusters to allow to implement and test the methods. The algorithms then will have to be run several times with different real supernova spectra as inputs and the results of those algorithms (final error estimate and convergence speed) evaluated in order to determine which approaches are the most promising for this problem.
 
