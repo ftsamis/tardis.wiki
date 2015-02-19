@@ -6,7 +6,7 @@
  * [Atomic Dataset (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#atomic-dataset)
  * [Search Algorithms (hard)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#parameter-fitting-search-algorithm)
 
-# Applying to GSoC through TARDIS
+# Applying to GSoC with TARDIS
 
 If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform) (**you need to also sign up on the official Melange Google site)**. We are also on Gitter (https://gitter.im/tardis-sn/tardis) and have a weekly videocon that you can participate in if there is interest. For more information you can also go to the [Manual](https://tardis.readthedocs.org). 
 
