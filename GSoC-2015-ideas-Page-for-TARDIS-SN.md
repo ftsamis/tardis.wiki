@@ -1,8 +1,12 @@
-## List of ideas
+# List of ideas
 
  * [Testing (easy)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#testing)
  * [Visualization (easy)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#visualization)
-### Applying to GSoC through TARDIS
+ * [Web interface (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#web-interface)
+ * [Atomic Dataset (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#atomic-dataset)
+ * [Search Algorithms (hard)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#parameter-fitting-search-algorithm)
+
+# Applying to GSoC through TARDIS
 
 If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform) (**you need to also sign up on the official Melange Google site)**. We are also on Gitter (https://gitter.im/tardis-sn/tardis) and have a weekly videocon that you can participate in if there is interest. For more information you can also go to the [Manual](https://tardis.readthedocs.org). 
 
@@ -11,7 +15,7 @@ A good first step is probably to start installing the software (http://tardis.re
 
 
 
-### A bit of background information
+# A bit of background information
 
 ![Supernova SN1994D; courtesy of Wikipedia](http://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/SN1994D.jpg/480px-SN1994D.jpg)
 
@@ -24,7 +28,7 @@ There are still many mysteries surrounding supernovae (e.g. their precise origin
 With sophisticated computer simulations astronomers try to reproduce their observed spectra to draw conclusion on the properties of the supernova ejecta and ultimately the explosion mechanism and progenitor stars. TARDIS is a code that can simulate spectra from inputs like supernova brightness, amount of Oxygen, amount of Silicon, etc. The idea is that if we put in the parameters that actually describe the supernovae the generated spectrum will closely match the observed spectrum.
 
 
-### The TARDIS project
+# The TARDIS project
 
 TARDIS aims to be an easy to use piece of software for research and training purposes. Unlike many other scientific codes, we have purposefully made it open-source. This enables scientists to use the code to analyze their observations, but also review the code and potentially fix errors.
 
@@ -32,7 +36,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 --------------
 
-### Testing
+## Testing
 **Difficulty:** Easy
 
 **Astronomy knowledge needed:** Low
@@ -41,7 +45,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 **Preliminaries:** Before the beginning of the program the student should choose a couple of untested bits of code, write tests for them and make a pull request.
 
-# Visualization
+## Visualization
 
 **Difficulty:** Easy
 
@@ -53,7 +57,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 **Preliminaries:** Currently the GUI has some issues with PySide and displaying table headers. It might be a nice quick fix to deal with that.
 
-### Web Interface
+## Web Interface
 
 **Difficulty:** Easy
 
@@ -63,7 +67,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 **Preliminaries:** Before the beginning of the program the student should create a simple web interface for creating TARDIS YAML files.
 
-### Atomic Datasets
+## Atomic Datasets
 
 
 **Difficulty:** Moderate
@@ -82,7 +86,7 @@ For this project you would help us make parsers for a variety of formats from a 
 
 **Preliminaries**: The student might write a small parser for some of the data tables that are publicly accessible (maybe using pyparsing). 
 
-### Parameter Fitting Search Algorithm
+## Parameter Fitting Search Algorithm
 
 **Difficulty:** Hard
 
