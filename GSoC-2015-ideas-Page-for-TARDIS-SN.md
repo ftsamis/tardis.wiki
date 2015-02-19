@@ -18,10 +18,6 @@ There are still many mysteries surrounding supernovae (e.g. their precise origin
 
 With sophisticated computer simulations astronomers try to reproduce their observed spectra to draw conclusion on the properties of the supernova ejecta and ultimately the explosion mechanism and progenitor stars. TARDIS is a code that can simulate spectra from inputs like supernova brightness, amount of Oxygen, amount of Silicon, etc. The idea is that if we put in the parameters that actually describe the supernovae the generated spectrum will closely match the observed spectrum.
 
-Here our specific projects
-
-[[TOC]]
-
 
 ### The TARDIS project
 
