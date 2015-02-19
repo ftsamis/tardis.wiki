@@ -39,7 +39,7 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 **Preliminaries:** Before the beginning of the program the student should choose a couple of untested bits of code, write tests for them and make a pull request.
 
-### Visualization
+# Visualization
 
 **Difficulty:** Easy
 
