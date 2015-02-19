@@ -51,7 +51,7 @@ For this project you would help us make parsers for a variety of formats from a 
 
 **Astronomy knowledge needed:** None/Low
 
-**Description:** TARDIS is based on a relatively complex physical model (the exploding star is dividided into concentric shells with different temperatures, elemental abundances, etc.) and for a given model it is very useful to explore this further. Currently, TARDIS provides a rather limited GUI (built on QT and matplotlib). For this project we would like someone to extend the graphical user interface to be able to display all the intricacies of the model. In a second we would like to change the GUI to fully-fletched graphical program that won't the user only explore the output, but also set parameters and re-run the simulation (which would be great for research and teaching purposes). 
+**Description:** TARDIS is based on a relatively complex physical model (the exploding star is dividided into concentric shells with different temperatures, elemental abundances, etc.) and for a given model it is very useful to explore this further. Currently, TARDIS provides a rather limited GUI (built on QT and matplotlib). For this project we would like someone to extend the graphical user interface to be able to display all the intricacies of the model. After the first part of the visualisation is done, we would like to add features so that TARDIS can be run as a fully-fletched graphical program. This will not only let the user explore the output, but also set parameters and re-run the simulation (which would be great for research and teaching purposes). 
 
 ![](http://i.imgur.com/dzY0ehs.png)
 
