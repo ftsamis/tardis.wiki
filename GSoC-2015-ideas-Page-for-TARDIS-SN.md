@@ -56,6 +56,8 @@ For this project you would help us make parsers for a variety of formats from a 
 
 ![](http://i.imgur.com/dzY0ehs.png)
 
+**Preliminaries:** Currently the GUI has some issues with PySide and displaying table headers. It might be a nice quick fix to deal with that.
+
 ### Web Interface
 
 **Difficulty:** Easy
