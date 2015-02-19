@@ -55,6 +55,14 @@ For this project you would help us make parsers for a variety of formats from a 
 
 ![](http://i.imgur.com/dzY0ehs.png)
 
+### Web Interface
+
+**Difficulty:** Medium
+
+**Astronomy knowledge required:** None/Low
+
+**Description:** Currently TARDIS has to take a YAML file with all the parameters needed for the simulation. The goal of this project would be to develop a web based interface that would allow you to enter those parameters via a web interface, run the simulation, plot the results and allow one to download the resulting data file. This would allow novice users, students and other researchers interested in trying out TARDIS to quickly run a simulation and see the results without any complicated local installation.
+
 ### Parameter Fitting Search Algorithm
 
 **Difficulty:** High
