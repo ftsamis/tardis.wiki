@@ -1,7 +1,9 @@
 ### Applying to GSoC through TARDIS
 
 If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform).
-For more information you can also go to the [Manual](https://tardis.readthedocs.org)
+For more information you can also go to the [Manual](https://tardis.readthedocs.org). 
+
+A good first step is probably to start installing the software (http://tardis.readthedocs.org/en/latest/installation.html) and then running the included example file (http://tardis.readthedocs.org/en/latest/running.html)
 
 ### A bit of background information
 
@@ -78,4 +80,3 @@ For this project the student would have to implement several optimization algori
 **Description:** The test coverage of TARDIS is currently somewhat spurious. This project would involve making sure that all aspects of TARDIS are covered by unit tests. This includes the core simulation routines that are written in C and all the Python code. The prospective student would have to come up with ways of testing C code (most likely via Cython wrappers) and write the tests within py.test framework which is what we use. For simulation code the student would have to capture typical output for various functions involved in physical simulations and build tests on top of that. This is needed for regression testing whenever any refactoring or changes happen in the simulation code.
 
 **Preliminaries:** Before the beginning of the program the student should choose a couple of untested bits of code, write tests for them and make a pull request.
-
