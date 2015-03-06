@@ -68,6 +68,8 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 **Preliminaries:** Before the beginning of the program the student should create a simple web interface for creating TARDIS YAML files.
 
+**Specific Instructions:** https://github.com/tardis-sn/tardis/issues/241
+
 ## Atomic Datasets
 
 
@@ -86,6 +88,8 @@ This data is not measured by astronomers, but most often gathered in a lab by at
 For this project you would help us make parsers for a variety of formats from a collection of atomic data sources (e.g. http://cdsweb.u-strasbg.fr/topbase/home.html, http://www.nist.gov/pml/data/asd.cfm, etc.) and in the second part put this into a database. The assembled database will not only be very interesting for us, but also for many other fields of astronomy that do rely on atomic data. 
 
 **Preliminaries**: The student might write a small parser for some of the data tables that are publicly accessible (maybe using pyparsing). 
+
+**Specific Instructions:** https://github.com/tardis-sn/tardis/issues/242
 
 ## Parameter Fitting Search Algorithm
 
