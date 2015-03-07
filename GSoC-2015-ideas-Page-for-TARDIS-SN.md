@@ -4,6 +4,7 @@
  * [Visualization (easy)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#visualization)
  * [Web interface (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#web-interface)
  * [Atomic Dataset (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#atomic-dataset)
+ * [Plasma module (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#plasma-module)
  * [Search Algorithms (hard)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#parameter-fitting-search-algorithm)
 
 # Applying to GSoC with TARDIS
@@ -93,7 +94,7 @@ For this project you would help us make parsers for a variety of formats from a 
 
 **Specific Instructions:** https://github.com/tardis-sn/tardis/issues/242
 
-## Plasma calculations
+## Plasma module
 
 **Difficulty:** Moderate
 
