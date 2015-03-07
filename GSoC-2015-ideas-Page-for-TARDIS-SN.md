@@ -93,6 +93,27 @@ For this project you would help us make parsers for a variety of formats from a 
 
 **Specific Instructions:** https://github.com/tardis-sn/tardis/issues/242
 
+## Plasma calculations
+
+https://www.dropbox.com/s/biqohufc2rwmgc0/plasma_overview.pdf?dl=0
+
+**Difficulty:** Moderate
+
+**Astronomy knowledge needed:** None/Low - physics is helpful
+
+**Programming skills**: advanced python
+
+**Description:** One of the main calculations that TARDIS performs is that of the state of the plasma. 
+This plasma state is calculated from the density and temperature in the simulation in multiple steps. 
+Currently it is not easily possible to add new physics by implementing new steps, however we are in the process
+of switching to a new framework. Currently we have transferred a small set of functions from the old framework to the new framework in the pull-request: https://github.com/tardis-sn/tardis/pull/215
+
+This project sees you performing open-heart surgery on one of the critical parts of TARDIS. The first step will be
+to move all existing functionality to the new framework make sure that everything works as before. Over the summer, 
+we will add further physics to the code using the new framework and your help. 
+
+**Specific Instructions:** Coming soon. please familiarize yourself with the pull request first
+
 ## Parameter Fitting Search Algorithm
 
 **Difficulty:** Hard
