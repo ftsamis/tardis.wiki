@@ -9,7 +9,7 @@
 
 # Applying to GSoC with TARDIS
 
-If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform) **(you need to also sign up on the official Melange Google site)**. We are also on Gitter (https://gitter.im/tardis-sn/tardis) and have a weekly videocon that you can participate in if there is interest. For more information you can also go to the [Manual](https://tardis.readthedocs.org). 
+If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform) **(you need to also sign up on the official Melange Google site)**. We are also on Gitter (https://gitter.im/tardis-sn/tardis) and have a weekly videocon that you can participate in if there is interest. For more information you can also go to the [Manual](https://tardis.readthedocs.org). Please contact us through the mailing list and introduce yourself. Gitter is also a good option.
 
 A good first step is probably to start installing the software (http://tardis.readthedocs.org/en/latest/installation.html) and then running the included example file (http://tardis.readthedocs.org/en/latest/running.html). For the actual development we try to stick to a test driven model (http://tardis.readthedocs.org/en/latest/workflow/development_workflow.html) using git and github (http://tardis.readthedocs.org/en/latest/workflow/git_workflow.html). 
 
