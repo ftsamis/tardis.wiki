@@ -9,11 +9,18 @@
 
 # Applying to GSoC with TARDIS
 
-If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform) **(you need to also sign up on the official Melange Google site)**. We are also on Gitter (https://gitter.im/tardis-sn/tardis) and have a weekly videocon that you can participate in if there is interest. For more information you can also go to the [Manual](https://tardis.readthedocs.org). Please contact us through the mailing list and introduce yourself. Gitter is also a good option.
+If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform) **(this is just an initial form there is more to this application including a sign-up to the official Melange Google site)**. We are also on Gitter (https://gitter.im/tardis-sn/tardis) and have a weekly videocon that you can participate in if there is interest. For more information you can also go to the [Manual](https://tardis.readthedocs.org). Please contact us through the mailing list and introduce yourself. Gitter is also a good option.
 
 A good first step is probably to start installing the software (http://tardis.readthedocs.org/en/latest/installation.html) and then running the included example file (http://tardis.readthedocs.org/en/latest/running.html). For the actual development we try to stick to a test driven model (http://tardis.readthedocs.org/en/latest/workflow/development_workflow.html) using git and github (http://tardis.readthedocs.org/en/latest/workflow/git_workflow.html). 
 
-The next step will be to do a Pull Request (some of them have more elaborate instructions under **Specific Instructions**). One Pull Request (does not necessarily have to be merged) is a requirement for an application. After you have some experience with TARDIS start writing an application (some good pointers are here http://www.quora.com/How-to-write-a-good-GSoC-proposal). You can chat to us about the application before submitting via Melange.
+The next steps are:
+ 1. Get in contact with the mailing list
+ 2. Select a project
+ 3. Many projects have additional specific instructions. They often involve the suggestion for a Pull Request.
+ 3. Make a Pull Request to our repository
+ 4. Start writing an application (some good pointers are here http://www.quora.com/How-to-write-a-good-GSoC-proposal). Be as specific as you can how you will spend 3 months with us.
+  If you have a good draft - feel free to share it with us and discuss.
+ 5. Submit application to Melange (this is very important as this is the official GSoC application)
 
 ## A bit of background information
 
