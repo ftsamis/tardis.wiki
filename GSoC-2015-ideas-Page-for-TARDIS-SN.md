@@ -67,6 +67,9 @@ Below are ideas of projects for students. For any questions about the projects, 
 
 **Preliminaries:** Currently the GUI has some issues with PySide and displaying table headers. It might be a nice quick fix to deal with that.
 
+**Specific Instructions:** https://github.com/tardis-sn/tardis/issues/264
+
+
 ## Web Interface
 
 **Difficulty:** Easy
@@ -117,7 +120,7 @@ This project sees you performing open-heart surgery on one of the critical parts
 to move all existing functionality to the new framework make sure that everything works as before. Over the summer, 
 we will add further physics to the code using the new framework and your help. 
 
-**Specific Instructions:** Coming soon. please familiarize yourself with the pull request first
+**Specific Instructions:** https://github.com/tardis-sn/tardis/issues/263
 
 ## Parameter Fitting Search Algorithm
 
