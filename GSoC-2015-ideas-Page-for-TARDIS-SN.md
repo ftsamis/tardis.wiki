@@ -14,7 +14,7 @@ If you are interested in participating, please join our mailing list, [tardis-sn
 A good first step is probably to start installing the software (http://tardis.readthedocs.org/en/latest/installation.html) and then running the included example file (http://tardis.readthedocs.org/en/latest/running.html). For the actual development we try to stick to a test driven model (http://tardis.readthedocs.org/en/latest/workflow/development_workflow.html) using git and github (http://tardis.readthedocs.org/en/latest/workflow/git_workflow.html). 
 
 The next steps are:
- 1. Get in contact with the mailing list
+ 1. Get in contact with the mailing list or gitter (introduce yourself)
  2. Select a project
  3. Many projects have additional specific instructions. They often involve the suggestion for a Pull Request.
  3. Make a Pull Request to our repository
