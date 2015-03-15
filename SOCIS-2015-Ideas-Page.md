@@ -1,15 +1,15 @@
 # List of ideas
 
- * [Testing (easy)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#testing)
- * [Visualization (easy)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#visualization)
- * [Web interface (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#web-interface)
- * [Atomic Dataset (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#atomic-dataset)
- * [Plasma module (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#plasma-module)
- * [Search Algorithms (hard)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#parameter-fitting-search-algorithm)
+ * [Testing (easy)](https://github.com/tardis-sn/tardis/wiki/SOCIS-2015-Ideas-Page#testing)
+ * [Visualization (easy)](https://github.com/tardis-sn/tardis/wiki/SOCIS-2015-Ideas-Page#visualization)
+ * [Web interface (moderate)](https://github.com/tardis-sn/tardis/wiki/SOCIS-2015-Ideas-Page#web-interface)
+ * [Atomic Dataset (moderate)](https://github.com/tardis-sn/tardis/wiki/SOCIS-2015-Ideas-Page#atomic-dataset)
+ * [Plasma module (moderate)](https://github.com/tardis-sn/tardis/wiki/SOCIS-2015-Ideas-Page#plasma-module)
+ * [Search Algorithms (hard)](https://github.com/tardis-sn/tardis/wiki/SOCIS-2015-Ideas-Page#parameter-fitting-search-algorithm)
 
-# Applying to GSoC with TARDIS
+# Applying to SOCIS with TARDIS
 
-If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform) **(this is just an initial form there is more to this application including a sign-up to the official Melange Google site)**. We are also on Gitter (https://gitter.im/tardis-sn/tardis) and have a weekly videocon that you can participate in if there is interest. For more information you can also go to the [Manual](https://tardis.readthedocs.org). Please contact us through the mailing list and introduce yourself. Gitter is also a good option.
+If you are interested in participating, please join our mailing list, [tardis-sn-dev](http://groups.google.com/group/tardis-sn-dev), and also fill out this [application form](https://docs.google.com/forms/d/1UZSY190YqkKYz9cVCzRm__O-y3fQH1FdGMXkq3ERr5g/viewform). We are also on Gitter (https://gitter.im/tardis-sn/tardis) and have a weekly videocon that you can participate in if there is interest. For more information you can also go to the [Manual](https://tardis.readthedocs.org). Please contact us through the mailing list and introduce yourself. Gitter is also a good option.
 
 A good first step is probably to start installing the software (http://tardis.readthedocs.org/en/latest/installation.html) and then running the included example file (http://tardis.readthedocs.org/en/latest/running.html). For the actual development we try to stick to a test driven model (http://tardis.readthedocs.org/en/latest/workflow/development_workflow.html) using git and github (http://tardis.readthedocs.org/en/latest/workflow/git_workflow.html). 
 
@@ -20,7 +20,6 @@ The next steps are:
  3. Make a Pull Request to our repository
  4. Start writing an application (some good pointers are here http://www.quora.com/How-to-write-a-good-GSoC-proposal). Be as specific as you can how you will spend 3 months with us.
   If you have a good draft - feel free to share it with us and discuss.
- 5. Submit application to Melange (this is very important as this is the official GSoC application)
 
 ## A bit of background information
 
