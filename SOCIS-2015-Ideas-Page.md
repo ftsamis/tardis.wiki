@@ -19,6 +19,7 @@ The next steps are:
  3. Many projects have additional specific instructions. They often involve the suggestion for a Pull Request.
  3. Make a Pull Request to our repository
  4. Start writing an application (some good pointers are here http://www.quora.com/How-to-write-a-good-GSoC-proposal, for GSoC but apply the same here). Be as specific as you can how you will spend 3 months with us.
+ 5. Submit an application on SOCIS 2015 page here http://sophia.estec.esa.int/socis/?q=node/21.
   If you have a good draft - feel free to share it with us and discuss.
 
 ## A bit of background information
