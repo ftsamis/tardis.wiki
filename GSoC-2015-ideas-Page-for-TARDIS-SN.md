@@ -2,7 +2,7 @@
 
  * [Testing (easy)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#testing)
  * [Visualization (easy)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#visualization)
- * [Web interface (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#web-interface)
+ * [Web interface (easy)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#web-interface)
  * [Atomic Dataset (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#atomic-dataset)
  * [Plasma module (moderate)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#plasma-module)
  * [Search Algorithms (hard)](https://github.com/tardis-sn/tardis/wiki/GSoC-2015-ideas-Page-for-TARDIS-SN#parameter-fitting-search-algorithm)
