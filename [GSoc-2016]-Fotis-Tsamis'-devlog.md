@@ -23,4 +23,6 @@
 * *6 Jun:* Taking over a second project: [TEP002](https://github.com/tardis-sn/tep/blob/master/TEP002_model_hdf5.rst), Introduce a `to_hdf` on the plasma based on @wkerzendorf's [#435](https://github.com/tardis-sn/tardis/pull/555): [#580](https://github.com/tardis-sn/tardis/pull/580), [#586](https://github.com/tardis-sn/tardis/pull/586).
 * *7 Jun:* Study the code structure of TARDIS to get a better idea of how the `to_hdf` methods should work.
 * *8 Jun:* Implement Filters, a way to select which properties should be stored by the `to_hdf` methods.
-* *9 Jun:* Start working on the `MontecarloRunner.to_hdf` method [#584](https://github.com/tardis-sn/tardis/pull/555), [#585](https://github.com/tardis-sn/tardis/pull/555). 
+* *9 Jun:* 
+    * Start working on the `MontecarloRunner.to_hdf` method [#584](https://github.com/tardis-sn/tardis/pull/555), [#585](https://github.com/tardis-sn/tardis/pull/555). 
+    * Move the `spectrum`, `spectrum_virtual` attributes from `Radial1DModel` to `MontecarloRunner` [#587](https://github.com/tardis-sn/tardis/pull/587).
