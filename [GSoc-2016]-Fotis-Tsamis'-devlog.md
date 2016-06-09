@@ -1,1 +1,26 @@
-Welcome to my devlog
+### Pre-GSoC:
+* Work on the YAMLLoader as part of the first objective.
+* Research JSON Schema and YAML as well as their Python implementations.
+
+### Bonding period:
+
+* *26 Apr:* 
+    * Start working on the JSON Schema transcript: [#549](https://github.com/tardis-sn/tardis/pull/549)
+    *          Express the `container-property` type to json schema: [#549](https://github.com/tardis-sn/tardis/pull/549)
+* *29 Apr - 2 May:* Write tests for Luke's changes on the configuration reader [lukeshingles/#1](https://github.com/lukeshingles/tardis/pull/1)
+* *3 May:* Significantly improve the old configuration validator documentation so it can be used as a reference. [#554](https://github.com/tardis-sn/tardis/pull/554)
+* *4 May:* Work on the YAMLLoader and make it work with the old validator.
+* *6 May:* Express the `quantity_range_sampled` type to JSON schema.
+* *9 May:* Work on the PR for the YAMLLoader, apply feedback.
+* *10-11 May:* Write a pytest for the YAMLLoader. 
+* *11-18 May:* Changes to merge [#555](https://github.com/tardis-sn/tardis/pull/555).
+* *13-17 May:* Write a script to transcode the entire configuration definition to JSON Schema.
+* *18-20 May:* Start working on the jsonschema validator.
+
+### Coding period
+* *23-27 May:* Implement and test the jsonschma validator. Some minor changes in the schema.
+* *30 May-3 Jun:* Final changes to the jsonschema validator, got it merged.
+* *6 Jun:* Taking over a second project: [TEP002](https://github.com/tardis-sn/tep/blob/master/TEP002_model_hdf5.rst), Introduce a `to_hdf` on the plasma based on @wkerzendorf's [#435](https://github.com/tardis-sn/tardis/pull/555).
+* *7 Jun:* Study the code structure of TARDIS to get a better idea of how the `to_hdf` methods should work.
+* *8 Jun:* Implement Filters, a way to select which properties should be stored by the `to_hdf` methods.
+* *9 Jun:* Start working on the `MontecarloRunner.to_hdf` method.
