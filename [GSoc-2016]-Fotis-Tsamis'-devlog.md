@@ -26,6 +26,12 @@
 * *9-10 Jun:* 
     * Start working on the `MontecarloRunner.to_hdf` method [#584](https://github.com/tardis-sn/tardis/pull/584), [#585](https://github.com/tardis-sn/tardis/pull/585). 
     * Move the `spectrum`, `spectrum_virtual` attributes from `Radial1DModel` to `MontecarloRunner` [#587](https://github.com/tardis-sn/tardis/pull/587).
-* *14 Jun:* 
+* *14-15 Jun:* 
     * Start working on the `Radial1DModel.to_hdf` method [#589](https://github.com/tardis-sn/tardis/pull/589). 
     * Create a jupyter notebook demonstrating the usage of `MontecarloRunner.to_hdf` method.
+* *16 Jun:*
+    * Research about how `pandas.{DataFrame,Series,HDFStore}`s work
+* *20 Jun:*
+    * Update `Radial1DModel.to_hdf` according to feedback.
+    * Commit an initial `Simulation.to_hdf` implementation.
+    * [Discuss](https://gitter.im/tardis-sn/tardis?at=57680e766577f032450ce50e) an approach to restructuring the configuration system.
