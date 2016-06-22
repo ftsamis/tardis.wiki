@@ -1,3 +1,5 @@
+[My PRs](https://github.com/tardis-sn/tardis/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Aftsamis) / [open](https://github.com/tardis-sn/tardis/issues?q=is%3Apr+author%3Aftsamis+is%3Aopen) || [My reported issues](https://github.com/tardis-sn/tardis/issues?utf8=%E2%9C%93&q=is%3Aissue%20author%3Aftsamis%20) / [open](https://github.com/tardis-sn/tardis/issues?q=is%3Aissue+author%3Aftsamis+is%3Aopen)
+
 ### Pre-GSoC:
 * Work on the YAMLLoader as part of the first objective.
 * Research JSON Schema and YAML as well as their Python implementations.
