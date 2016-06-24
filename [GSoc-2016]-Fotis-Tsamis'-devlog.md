@@ -37,3 +37,11 @@
     * Update `Radial1DModel.to_hdf` according to feedback.
     * Commit an initial `Simulation.to_hdf` implementation.
     * [Discuss](https://gitter.im/tardis-sn/tardis?at=57680e766577f032450ce50e) an approach to restructuring the configuration system.
+* *22 Jun:*
+    * Complete `Simulation.to_hdf` and get it merged. [#596](https://github.com/tardis-sn/tardis/pull/596).
+    * Fix and update the tardis_example.tar.gz file [#599](https://github.com/tardis-sn/tardis/pull/599), solving [#577](https://github.com/tardis-sn/tardis/issues/577)
+* *23 Jun:*
+    * Final changes to the `to_hdf` branch. Ready to merge with master (after conflict solving).
+    * Add a jupyter notebook to document the usage of the various `to_hdf` methods. [to_hdf.ipynb](https://github.com/tardis-sn/tardis/blob/to_hdf/docs/notebooks/to_hdf.ipynb)
+* *24 Jun:*
+    * Play around with SnakeViz, in order to profile the brand new jsonschema implementation of the configuration validator.
