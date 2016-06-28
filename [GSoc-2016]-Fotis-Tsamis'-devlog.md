@@ -45,3 +45,6 @@
     * Add a jupyter notebook to document the usage of the various `to_hdf` methods. [to_hdf.ipynb](https://github.com/tardis-sn/tardis/blob/to_hdf/docs/notebooks/to_hdf.ipynb)
 * *24 Jun:*
     * Play around with SnakeViz, in order to profile the brand new jsonschema implementation of the configuration validator.
+* *27 Jun:*
+    * Profile the new configuration system implementation (`YAMLLoader`, `DefaultDraft4Validator`) with cProfile (and SnakeViz) and [line_profiler](https://github.com/rkern/line_profiler) to find out that there is a minor ~0.5s slowdown caused by the new implementation.
+    * Start restructuring the model [#608](https://github.com/tardis-sn/tardis/pull/608)
