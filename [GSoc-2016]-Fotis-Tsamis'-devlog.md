@@ -50,7 +50,7 @@
     * Start a PR about restructuring the model [#608](https://github.com/tardis-sn/tardis/pull/608)
 * *28-29 Jun:*
     * Discuss with mentors how the model should be structured.
-    * Read some documentation on subclassing `astropy.units.Quantity`, and Python descriptors which both might be useful for creating a `Density` class which would dynamically return a density depending on `time_explosion`.
+    * Read some documentation on subclassing `astropy.units.Quantity`, and Python descriptors which both might be useful for creating a `Density` class which would dynamically return a density, whenever evaluated, depending on `time_explosion`.
 * *30 Jun:*
     * Do some corrections on the TEP002/to_hdf project. [#617](https://github.com/tardis-sn/tardis/pull/617), [#618](https://github.com/tardis-sn/tardis/pull/618)
 
