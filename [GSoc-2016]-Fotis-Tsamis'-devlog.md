@@ -47,4 +47,11 @@
     * Play around with SnakeViz, in order to profile the brand new jsonschema implementation of the configuration validator.
 * *27 Jun:*
     * Profile the new configuration system implementation (`YAMLLoader`, `DefaultDraft4Validator`) with cProfile (and SnakeViz) and [line_profiler](https://github.com/rkern/line_profiler) to find out that there is a minor ~0.5s slowdown caused by the new implementation.
-    * Start restructuring the model [#608](https://github.com/tardis-sn/tardis/pull/608)
+    * Start a PR about restructuring the model [#608](https://github.com/tardis-sn/tardis/pull/608)
+* *28-29 Jun:*
+    * Discuss with mentors how the model should be structured.
+    * Read some documentation on subclassing `astropy.units.Quantity`, and Python descriptors which both might be useful for creating a `Density` class which would dynamically return a density depending on `time_explosion`.
+* *30 Jun:*
+    * Do some corrections on the TEP002/to_hdf project. [#617](https://github.com/tardis-sn/tardis/pull/617), [#618](https://github.com/tardis-sn/tardis/pull/618)
+
+**Note: Less active until 11 Jul in order to participate in DebConf16, at Cape Town. Still ahead of schedule. (Next TEP006 milestone: 19 Jul)**
