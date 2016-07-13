@@ -55,3 +55,6 @@
     * Do some corrections on the TEP002/to_hdf project. [#617](https://github.com/tardis-sn/tardis/pull/617), [#618](https://github.com/tardis-sn/tardis/pull/618)
 
 **Note: Less active until 11 Jul in order to participate in DebConf16, at Cape Town. Still ahead of schedule. (Next TEP006 milestone: 19 Jul)**
+
+* *12-13 Jul:*
+    * Further work on the cleaned-up Radial1DModel.
