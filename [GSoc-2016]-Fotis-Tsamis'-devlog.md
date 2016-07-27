@@ -54,7 +54,24 @@
 * *30 Jun:*
     * Do some corrections on the TEP002/to_hdf project. [#617](https://github.com/tardis-sn/tardis/pull/617), [#618](https://github.com/tardis-sn/tardis/pull/618)
 
-**Note: Less active until 11 Jul in order to participate in DebConf16, at Cape Town. Still ahead of schedule. (Next TEP006 milestone: 19 Jul)**
+**Note: Less active until 11 Jul in order to participate in DebConf16, at Cape Town.**
 
 * *12-13 Jul:*
     * Further work on the cleaned-up Radial1DModel.
+* *14-15 Jul:*
+    * Some progress on the config_reader cleanup issue [#623](https://github.com/tardis-sn/tardis/pull/623)
+    * Open issue [#624](https://github.com/tardis-sn/tardis/issues/624) about range properties representation in the configuration.
+* *19 Jul:*
+    * Revert adding the property exponent to the exponential density mode
+    * Fix older configuration files which mistakenly had this property.
+* *20-22 Jul:*
+    * Restructure the plasma, which involves replacing LegacyPlasmaArray with an assemble_plasma function. [#635](https://github.com/tardis-sn/tardis/pull/635)
+* *25 Jul:*
+    * Start working on the Simulation restructure, which should be the final and biggest step for the upstream restructure branch.
+    * Open issue [#633](https://github.com/tardis-sn/tardis/issues/633) about discovered misuse of 'none' default values in the configuration.
+* *26 Jul:*
+    * Adjust MontecarloRunner to the restructured Radial1DModel. [#636](https://github.com/tardis-sn/tardis/pull/636)
+    * Troubleshoot `assemble_plasma` failing to properly create a `BasePlasma` instance after testing.
+* *27 Jul:*
+    * Update [tardis_example.tar.gz](http://opensupernova.org/~ftsamis/tardis_example.tar.gz) which had some outdated commented out properties.
+    * More troubleshooting of `assemble_plasma` failing to properly create a `BasePlasma` instance after testing.
