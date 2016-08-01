@@ -75,3 +75,8 @@
 * *27 Jul:*
     * Update [tardis_example.tar.gz](http://opensupernova.org/~ftsamis/tardis_example.tar.gz) which had some outdated commented out properties.
     * More troubleshooting of `assemble_plasma` failing to properly create a `BasePlasma` instance after testing.
+* *29 Jul:*
+    * Fix `assemble_plasma`.
+    * Further work on the `Simulation` restructure.
+* *1 Aug:*
+    * Fix the `Simulation`'s hold_iterations code logic and logging messages [#638](https://github.com/tardis-sn/tardis/pull/638)
