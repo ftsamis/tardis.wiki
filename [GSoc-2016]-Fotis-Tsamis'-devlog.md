@@ -67,7 +67,7 @@
 * *20-22 Jul:*
     * Restructure the plasma, which involves replacing LegacyPlasmaArray with an assemble_plasma function. [#635](https://github.com/tardis-sn/tardis/pull/635)
 * *25 Jul:*
-    * Start working on the Simulation restructure, which should be the final and biggest step for the upstream restructure branch.
+    * Start designing the Simulation restructure, which should be the final and biggest step for the upstream restructure branch.
     * Open issue [#633](https://github.com/tardis-sn/tardis/issues/633) about discovered misuse of 'none' default values in the configuration.
 * *26 Jul:*
     * Adjust MontecarloRunner to the restructured Radial1DModel. [#636](https://github.com/tardis-sn/tardis/pull/636)
