@@ -54,7 +54,7 @@
 * *30 Jun:*
     * Do some corrections on the TEP002/to_hdf project. [#617](https://github.com/tardis-sn/tardis/pull/617), [#618](https://github.com/tardis-sn/tardis/pull/618)
 
-**Note: Less active until 11 Jul in order to participate in DebConf16, at Cape Town.**
+**Note: After discussion with my mentor we agreed I could take some time from my project until 11 Jul in order to participate in DebConf16, at Cape Town.**
 
 * *12-13 Jul:*
     * Further work on the cleaned-up Radial1DModel.
@@ -80,3 +80,23 @@
     * Further work on the `Simulation` restructure.
 * *1 Aug:*
     * Fix the `Simulation`'s hold_iterations code logic and logging messages [#638](https://github.com/tardis-sn/tardis/pull/638)
+* *3-5 Aug:*
+    * Further work on the montecarlo restructuring PR [#636](https://github.com/tardis-sn/tardis/pull/636):
+        * Adjust the Cython code of the MontecarloRunner to work with the restructured model and plasma.
+        * Remove every usage of the Configuration object from the Cython code.
+        * Move all the montecarlo related configuration processing from config_reader to the `MontecarloRunner.from_config` classmethod.
+* *8 Aug:*
+    * Analyze the JBlues code and discover that the NLTE mode was practically not working. [#635](https://github.com/tardis-sn/tardis/pull/635)
+    * Remove LTEJBlues and add JBluesBlackBody and fix the logic behind when the JBluesBlackBody module is added to the plasma.
+* *9 Aug:*
+    * Make a processing plasma property class for each of the different JBlues instead of having it as an input plasma property. [#635](https://github.com/tardis-sn/tardis/pull/635)
+    * Move all the plasma related configuration processing from config_reader to the assemble_plasma function.
+* *10-11 Aug:*
+    * Minor setback: Locally merge all the restructure PRs, and test them with `tardis_example.yml` as input to find out that a tiny mistake in the Simulation restructure branch ruined the output.
+    * After debugging, test again and compare the output of the restructured code with upstream `master`. Everything is working as supposed to, and the outputs are exactly the same.
+* *13 Aug:*
+    * Add support for the remaining specific density types in the restructured Model. [#632](https://github.com/tardis-sn/tardis/pull/632)
+    * Detect an issue where the configuration option `montecarlo.virtual_spectrum_range.num` is not used [#644](https://github.com/tardis-sn/tardis/issues/644)
+* *14 Aug:*
+    * Add support for reading Model density and velocity from a file in the restructured Model. Adjust the `model_reader` module to achieve that. [#632](https://github.com/tardis-sn/tardis/pull/632)
+    * Move all the model related configuration processing from config_reader to the Radial1DModel class.
