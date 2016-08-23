@@ -1,7 +1,61 @@
-### Overview:
-**To be filled for the final evaluation.**
+# Work Product
+This is a summary of the work I did as part of Google Summer of Code 2016.
 
-[My PRs](https://github.com/tardis-sn/tardis/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Aftsamis) / [open](https://github.com/tardis-sn/tardis/issues?q=is%3Apr+author%3Aftsamis+is%3Aopen) || [My reported issues](https://github.com/tardis-sn/tardis/issues?utf8=%E2%9C%93&q=is%3Aissue%20author%3Aftsamis%20) / [open](https://github.com/tardis-sn/tardis/issues?q=is%3Aissue+author%3Aftsamis+is%3Aopen)
+My Pull Requests | My reported issues
+------------ | -------------
+[Open](https://github.com/tardis-sn/tardis/issues?q=is%3Apr+author%3Aftsamis+is%3Aopen) | [Open](https://github.com/tardis-sn/tardis/issues?q=is%3Aissue+author%3Aftsamis+is%3Aopen)
+[All](https://github.com/tardis-sn/tardis/pulls?utf8=%E2%9C%93&q=is%3Apr%20author%3Aftsamis) | [All](https://github.com/tardis-sn/tardis/issues?utf8=%E2%9C%93&q=is%3Aissue%20author%3Aftsamis%20)
+
+**All my commits: [master](https://github.com/tardis-sn/tardis/commits/master?author=ftsamis) and [restructure](https://github.com/tardis-sn/tardis/pull/652/commits?author=ftsamis)**
+
+### Overview
+My assigned GSoC project was [TEP006 - Configuration parsing improvement](https://github.com/tardis-sn/tep/blob/master/TEP006_configuration_tags.rst), but since I implemented a crucial part of it early on, I took over a second unassigned project idea [TEP002 - TARDIS hdf5 data storage capabilities](https://github.com/tardis-sn/tep/blob/master/TEP002_model_hdf5.rst) after discussion with my mentor - [@wkerzendorf](https://github.com/wkerzendorf) and successfully completed it as well. Apart from these two, another task that I managed to work on was restructuring the Python code base of TARDIS. This worked well in combination with my official project because it made instantiating the different objects of TARDIS more consistent and the connections between them more logical.
+
+### Work I did as part of TEP006 (official project)
+- Use YAML tags to do some special parsing (Quantities)
+    * Write a custom YAMLLoader class with a constructor and an implicit resolver to parse scalars like `5 km/s` to an `astropy.units.Quantity` object.
+    * Contribute a [patch](https://bitbucket.org/xi/pyyaml/pull-requests/12/properly-copy-the-implicit-resolvers-dict/diff) to an upstream pyyaml bug.
+
+- Exchange the config_validator with the readily available package jsonschema.
+    * Transcode the entire custom-made schema to JSON Schema.
+    * Replace the custom-made validator of **~1.500** lines of code with **~70** lines of a slightly customized jsonschema validator.
+    * Customize the validator to be able to set default values while validating, since the Python implementation of jsonschema ignores the `default` property.
+
+- Implement a more modular way of initializing the various objects of TARDIS
+    * Implement a `from_config` classmethod for each one of the objects that need information from the configuration file. Given a configuration object this classmethod will do all the required post-parse processing for the particular object and return an instance of it. Objects affected are `Radial1DModel`, `MontecarloRunner`, `BasePlasma` (assemble_plasma), and `Simulation`.
+    * Distribute almost all of the code of `config_reader.Configuration.from_config_dict` classmethod to the various objects' `from_config` classmethods, effectively reducing the size of an initially huge and unstructured method to a couple of lines. 
+
+
+### Work I did as part of TEP002 (additional project)
+I implemented a `to_hdf` method for each of `Radial1DModel`, `BasePlasma`, `MontecarloRunner`, `TARDISSpectrum` and `Simulation`. These methods store the state of TARDIS after every iteration of the Simulation (or per request) to an [HDF5](https://en.wikipedia.org/wiki/Hierarchical_Data_Format#HDF5) file in the disk, using the python library _pandas_. This project was reportedly helpful in implementing the Integration Tests, which was a different GSoC2016 project developed by a fellow student.
+
+### Work I did as part of restructuring the Python code (additional project)
+- Restructure the `Radial1DModel` object
+    * Agree on a target structure with my mentor, and move irrelevant or duplicate attributes from the `Radial1DModel` to a more appropriate object.
+    * Express non-primitive attributes, i.e. attributes derived from other attributes, as dynamically calculated Python properties, such as if a primitive attribute is changed, the derived ones will be automatically adjusted.
+    * Decouple plasma from the model.
+    * Create a `HomologousDensity` class which dynamically provides a properly scaled density array.
+    * Write a proper `__init__` method which takes all the needed parameters separately, instead of a configuration object.
+- Restructure the `MontecarloRunner` object
+    * Improve the `__init__` method to accept some extra relevant arguments which were previously stored in the `Simulation` object.
+    * Adjust the Cython code (montecarlo.pyx) to use the attributes stored by the `__init__` method, instead of accessing them through a configuration object.
+    * Pass plasma too to the `MontecarloRunner` instead of only passing a model, since plasma is now separated from model.
+- Restructure the `Simulation` object
+    * Make the `Simulation` object act mainly as a container of a runner, a model and a plasma instance.
+    * Implement a simple callback system which allows calling a custom function after every iteration of the simulation, passing the simulation object itself as an argument.
+    * Better organize the code which is executed in every iteration in one method instead of repeating it.
+    * Move attributes that logically belonged to the `MontecarloRunner` there.
+    * Remove duplicate properties copied from the `MontecarloRunner`.
+    * Write a proper `__init__` method which takes all the needed parameters separately, instead of a configuration object.
+
+### Ideas for future improvement
+1. [Simulation and MontecarloRunner should be one](https://github.com/tardis-sn/tardis/issues/647)
+1. [Convergence strategy should have its own class](https://github.com/tardis-sn/tardis/issues/646)
+1. [None/none/null default value in plasma configuration schema](https://github.com/tardis-sn/tardis/issues/633)
+1. Adding a `**kwargs` parameter to all the `from_config` classmethods, in order to allow overriding one or more of the (many) options with a custom value while reading most of them from a configuration file. This provides much flexibility, since it's an additional option between calling the `__init__` method of an object with a usually big list of parameters and calling the `from_config` classmethod with only a configuration object. This requires discussion with the team, as there were disagreements on if it will be useful.
+
+# Devlog
+This is a diary, which was frequently updated, listing the work I did in a daily basis.
 
 ### Pre-GSoC:
 * Work on the YAMLLoader as part of the first objective.
